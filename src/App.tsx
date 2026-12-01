@@ -3071,7 +3071,7 @@ export default function App() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto mt-6 pt-5 border-t border-white/10 flex items-center justify-center">
-          <span className="inline-flex items-center gap-1.5 text-[11px] text-white/55">
+          <span className="inline-flex items-center gap-1.5 text-[11px] text-white/75">
             <Sparkles className="w-3 h-3 text-[#C3A370]" />
             이 사이트는 AI로 제작되었습니다 · Created with AI
           </span>
