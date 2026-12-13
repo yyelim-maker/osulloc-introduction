@@ -3046,35 +3046,140 @@ export default function App() {
       {/* ==============================================
            9. FOOTER
            ============================================== */}
-      <footer className="bg-[#0F231B] text-white/60 text-xs py-12 px-6 border-t border-white/10">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
-          <div>
-            <span className="text-xl tracking-[0.25em] font-serif-kr font-bold text-white block mb-2">
-              OSULLOC
+      <footer className="bg-[#0F231B] text-white/65 text-xs py-14 px-6 border-t border-white/10">
+        <div className="max-w-7xl mx-auto">
+          {/* Top Brand Row */}
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+              <span className="text-xl tracking-[0.25em] font-serif-kr font-bold text-white block mb-2">
+                OSULLOC
+              </span>
+              <p className="text-[11px] text-[#E8DCC4]/75">
+                제주의 자연을 오롯이 담아낸 한 잔의 쉼, 오설록 브랜드 쇼케이스 &amp; 티 도감
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row items-center gap-4 text-[11px]">
+              <a
+                href="https://www.osulloc.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#E8DCC4]/85 hover:text-white transition flex items-center gap-1"
+              >
+                <span>공식 온라인몰</span>
+                <ExternalLink className="w-3 h-3 text-[#C3A370]" />
+              </a>
+              <span className="hidden sm:inline text-white/30">|</span>
+              <p>© OSULLOC All rights reserved.</p>
+            </div>
+          </div>
+
+          {/* Credits Section */}
+          <div className="mt-10 pt-9 border-t border-white/10">
+            <div className="flex items-center gap-3 mb-6">
+              <h2 className="font-display text-sm tracking-[0.22em] uppercase text-[#C3A370] font-semibold">
+                Credits
+              </h2>
+              <div className="h-px flex-1 bg-white/10" />
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+              {/* Created by */}
+              <div className="rounded-2xl bg-[#142920]/70 border border-white/10 p-5 sm:p-6">
+                <h3 className="font-serif-kr text-[13px] sm:text-sm font-semibold text-[#F8F6F0] mb-3.5 pb-2.5 border-b border-white/10 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                  <span>Created by</span>
+                  <span className="text-[11px] font-sans font-normal text-[#C3A370]">
+                    (기획 · 디렉팅 · 배포)
+                  </span>
+                </h3>
+                <ul className="space-y-2 text-[11.5px] sm:text-xs text-[#EFECE4]/80 leading-relaxed">
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>오설록 브랜드 홍보용 랜딩페이지 콘셉트 기획</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>핵심 기능 구성 (오설록 브랜드 소개, 나만의 티 찾기, 브루잉 타이머, 공간 소개)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>메인 배경 및 주요 티 라인업(일로향, 삼다연 제주영귤, 웨딩 그린티, 마스터즈 기프트 에디션)의 분위기·색감 기준 설정 및 이미지 매칭 지정</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>메뉴바 디테일 요소 아이디어 제시</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>브라우저 환경 내 이미지 미노출 이슈 및 데이터 유지 오류 검수 후 수정 방향 피드백 제공</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>최종 배포 및 관리</span>
+                  </li>
+                </ul>
+              </div>
+
+              {/* AI Assistance */}
+              <div className="rounded-2xl bg-[#142920]/70 border border-white/10 p-5 sm:p-6">
+                <h3 className="font-serif-kr text-[13px] sm:text-sm font-semibold text-[#F8F6F0] mb-3.5 pb-2.5 border-b border-white/10 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                  <span>AI Assistance</span>
+                  <span className="text-[11px] font-sans font-normal text-[#C3A370]">
+                    (기획 구체화 · 개발 · 디자인): Google Gemini &amp; Google AI Studio
+                  </span>
+                </h3>
+                <ul className="space-y-2 text-[11.5px] sm:text-xs text-[#EFECE4]/80 leading-relaxed">
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>기획안 구체화 및 문서화 (요구사항을 반영한 섹션별 세부 콘텐츠 초안 작성 및 시각화된 기획안 문서 생성)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>코드 구현 및 개발 (웹 퍼블리싱, 티 취향 진단 테스트 로직, 제품 카테고리 필터 및 상세 팝업 모달, 브루잉 타이머 기능 구현)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>기능 아이디어 제공 (티 도감, 티 컬렉션)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                    <span>지정된 무드와 색감에 맞춘 전체 디자인 및 이미지 생성</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Sources & AI Disclosure */}
+            <div className="rounded-2xl bg-[#142920]/50 border border-[#C3A370]/20 px-5 py-4 sm:px-6 sm:py-5">
+              <h3 className="font-serif-kr text-[13px] sm:text-sm font-semibold text-[#F8F6F0] mb-2.5 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                <span>Sources &amp; AI Disclosure</span>
+                <span className="text-[11px] font-sans font-normal text-[#C3A370]">
+                  (출처 및 AI 이미지 표기)
+                </span>
+              </h3>
+              <ul className="space-y-1.5 text-[11.5px] sm:text-xs text-[#EFECE4]/80 leading-relaxed">
+                <li className="flex items-start gap-2">
+                  <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                  <span>
+                    <strong className="font-medium text-[#E8DCC4]">브랜드 콘셉트 및 차 정보 출처:</strong> 오설록(OSULLOC) 공식 브랜드 스토리 및 제품 정보 참고
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-[#C3A370] font-bold flex-shrink-0">·</span>
+                  <span>
+                    <strong className="font-medium text-[#E8DCC4]">이미지 안내:</strong> 본 웹페이지에 사용된 모든 이미지는 AI를 활용하여 생성되었습니다.
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Bottom AI Notice */}
+          <div className="mt-8 pt-5 border-t border-white/10 flex items-center justify-center">
+            <span className="inline-flex items-center gap-1.5 text-[11px] text-white/75">
+              <Sparkles className="w-3 h-3 text-[#C3A370]" />
+              이 사이트는 AI로 제작되었습니다 · Created with AI
             </span>
-            <p className="text-[11px]">
-              제주의 자연을 오롯이 담아낸 한 잔의 쉼, 오설록 브랜드 쇼케이스 &amp; 티 도감
-            </p>
           </div>
-          <div className="flex flex-col sm:flex-row items-center gap-4 text-[11px]">
-            <a
-              href="https://www.osulloc.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-white transition flex items-center gap-1"
-            >
-              <span>공식 온라인몰</span>
-              <ExternalLink className="w-3 h-3 text-[#C3A370]" />
-            </a>
-            <span className="hidden sm:inline text-white/30">|</span>
-            <p>© OSULLOC All rights reserved.</p>
-          </div>
-        </div>
-        <div className="max-w-7xl mx-auto mt-6 pt-5 border-t border-white/10 flex items-center justify-center">
-          <span className="inline-flex items-center gap-1.5 text-[11px] text-white/75">
-            <Sparkles className="w-3 h-3 text-[#C3A370]" />
-            이 사이트는 AI로 제작되었습니다 · Created with AI
-          </span>
         </div>
       </footer>
 
